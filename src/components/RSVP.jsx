@@ -127,7 +127,7 @@ const RSVP = () => {
             return;
         }
 
-        const phoneNumber = "917320817939"
+        const phoneNumber = "917254906434"
 
         const responseText =
             attending === "yes"

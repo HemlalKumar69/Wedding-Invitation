@@ -15,9 +15,9 @@ const Footer = () => {
             </p>
 
             {/* Music Button */}
-            <button className="absolute bottom-8 right-8 bg-gold text-black w-14 h-14 rounded-full shadow-lg hover:scale-110 transition">
+            {/* <button className="absolute bottom-8 right-8 bg-gold text-black w-14 h-14 rounded-full shadow-lg hover:scale-110 transition">
                 🎵
-            </button>
+            </button> */}
 
         </footer>
     );
